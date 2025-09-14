@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padhaimate | Resources</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f3f4f6;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #4f46e5;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .brand {
+      font-size: 1.4em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav .links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav .links a:hover {
+      color: #a5b4fc;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #4f46e5;
+      margin-bottom: 25px;
+    }
+
+    /* Upload Box */
+    .upload-box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+    .upload-box input[type="text"],
+    .upload-box input[type="file"],
+    .upload-box select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+    .upload-box button {
+      background: #4f46e5;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s ease;
+    }
+    .upload-box button:hover {
+      background: #4338ca;
+    }
+
+    /* Search Box */
+    .search-box {
+      display: flex;
+      margin-bottom: 20px;
+    }
+    .search-box input {
+      flex: 1;
+      padding: 12px;
+      border-radius: 8px 0 0 8px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+    .search-box button {
+      padding: 12px 20px;
+      border: none;
+      background: #4f46e5;
+      color: white;
+      border-radius: 0 8px 8px 0;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s ease;
+    }
+    .search-box button:hover {
+      background: #4338ca;
+    }
+
+    /* Resource Cards */
+    .resource-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+    .resource-card h3 {
+      margin: 0 0 10px 0;
+      color: #1e293b;
+    }
+    .resource-card p {
+      margin: 4px 0;
+      color: #555;
+    }
+    .resource-card a {
+      text-decoration: none;
+      color: white;
+      background: #22c55e;
+      padding: 8px 12px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-top: 10px;
+      transition: background 0.3s ease;
+    }
+    .resource-card a:hover {
+      background: #16a34a;
+    }
+    .rating {
+      color: #f59e0b;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="brand">Padhaimate</div>
+    <div class="links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="classes.html">Classes</a>
+      <a href="doubts.html">Doubts</a>
+      <a href="resources.html">Resources</a>
+    </div>
+  </nav>
+
+  <!-- Container -->
+  <div class="container">
+    <h1>Resources</h1>
+
+    <!-- Upload Notes (Mentor Only) -->
+    <div class="upload-box">
+      <h2>Upload Notes / PDF / Link</h2>
+      <input type="text" placeholder="Title of Resource">
+      <input type="text" placeholder="Subject / Topic">
+      <input type="file" placeholder="Upload File">
+      <button>Upload Resource</button>
+    </div>
+
+    <!-- Search Resources -->
+    <div class="search-box">
+      <input type="text" placeholder="Search notes by topic or subject">
+      <button>Search</button>
+    </div>
+
+    <!-- Resource Cards -->
+    <div class="resource-card">
+      <h3>Data Structures Notes</h3>
+      <p><strong>Subject:</strong> Computer Science</p>
+      <p><strong>Uploaded by:</strong> Rohan Sharma</p>
+      <p class="rating">⭐ 4.5 / 5</p>
+      <a href="#">Download / View</a>
+    </div>
+
+    <div class="resource-card">
+      <h3>Database Fundamentals PDF</h3>
+      <p><strong>Subject:</strong> Computer Science</p>
+      <p><strong>Uploaded by:</strong> Ananya Verma</p>
+      <p class="rating">⭐ 4.8 / 5</p>
+      <a href="#">Download / View</a>
+    </div>
+
+    <div class="resource-card">
+      <h3>Math Formulas Compilation</h3>
+      <p><strong>Subject:</strong> Mathematics</p>
+      <p><strong>Uploaded by:</strong> Priya Singh</p>
+      <p class="rating">⭐ 4.6 / 5</p>
+      <a href="#">Download / View</a>
+    </div>
+
+  </div>
+
+</body>
+</html>

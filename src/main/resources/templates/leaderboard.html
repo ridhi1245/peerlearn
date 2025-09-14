@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #0f3460;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: #fff;
+    }
+
+    header a {
+      text-decoration: none;
+      color: #e94560;
+      font-weight: bold;
+      background: #fff;
+      padding: 8px 15px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      background: #e94560;
+      color: #fff;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #e94560;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 15px;
+      text-align: center;
+    }
+
+    th {
+      background: #0f3460;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    tr {
+      background: rgba(255, 255, 255, 0.05);
+      transition: 0.3s;
+    }
+
+    tr:nth-child(even) {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    tr:hover {
+      background: rgba(233, 69, 96, 0.3);
+    }
+
+    td {
+      font-size: 0.95rem;
+    }
+
+    .rank {
+      font-weight: bold;
+      color: #ffd700;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Leaderboard</h1>
+    <a href="dashboard.html">⬅ Back to Dashboard</a>
+  </header>
+
+  <div class="container">
+    <h2>🏆 Top Performers</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Reputation Points</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td>Rohan Sharma</td>
+          <td>Mentor</td>
+          <td>980</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td>Ananya Verma</td>
+          <td>Student</td>
+          <td>860</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td>Arjun Mehta</td>
+          <td>Student</td>
+          <td>745</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td>Priya Singh</td>
+          <td>Mentor</td>
+          <td>690</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td>Vikram Joshi</td>
+          <td>Student</td>
+          <td>620</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padhaimate | Register for Class</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fafb;
+      color: #333;
+    }
+
+    nav {
+      background: #4f46e5;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .brand {
+      font-size: 1.4em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav .links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav .links a:hover {
+      color: #a5b4fc;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #4f46e5;
+      margin-bottom: 25px;
+    }
+
+    .class-details {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+    .class-details h2 {
+      margin: 0 0 10px 0;
+      color: #1e293b;
+    }
+    .class-details p {
+      margin: 4px 0;
+      color: #555;
+    }
+
+    /* Registration Form */
+    .reg-box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .reg-box label {
+      font-weight: 500;
+      display: block;
+      margin: 10px 0 5px;
+    }
+    .reg-box input,
+    .reg-box textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+      margin-bottom: 15px;
+    }
+    .reg-box button {
+      background: #4f46e5;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s ease;
+      display: block;
+      margin: 0 auto;
+    }
+    .reg-box button:hover {
+      background: #4338ca;
+    }
+
+    .success-message {
+      display: none;
+      text-align: center;
+      background: #dcfce7;
+      color: #166534;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="brand">Padhaimate</div>
+    <div class="links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="classes.html">Classes</a>
+      <a href="doubts.html">Doubts</a>
+      <a href="resources.html">Resources</a>
+    </div>
+  </nav>
+
+  <!-- Container -->
+  <div class="container">
+    <h1>Register for Class</h1>
+
+    <!-- Class Details -->
+    <div class="class-details">
+      <h2>Introduction to Spring Boot</h2>
+      <p><strong>Mentor:</strong> Rohan Sharma</p>
+      <p><strong>Time:</strong> 5 PM, 15th Sept</p>
+      <p><strong>Location:</strong> Online (Google Meet)</p>
+    </div>
+
+    <!-- Registration Form -->
+    <div class="reg-box">
+      <form id="classRegForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="roll">Roll Number</label>
+        <input type="text" id="roll" placeholder="Enter your roll number" required>
+
+        <label for="msg">Message (Optional)</label>
+        <textarea id="msg" rows="3" placeholder="Any message for the mentor?"></textarea>
+
+        <button type="submit">Confirm Registration</button>
+      </form>
+
+      <div class="success-message" id="successMsg">
+        ✅ You have successfully registered for this class!  
+        A confirmation has been sent to your email.
+      </div>
+    </div>
+  </div>
+
+  <!-- Small Script for Demo -->
+  <script>
+    document.getElementById('classRegForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('successMsg').style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>

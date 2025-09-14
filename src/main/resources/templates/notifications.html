@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padhaimate | Notifications and Chat</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f3f4f6;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #4f46e5;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .brand {
+      font-size: 1.4em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav .links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav .links a:hover {
+      color: #a5b4fc;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #4f46e5;
+      margin-bottom: 25px;
+    }
+
+    /* Notifications */
+    .notifications {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+    .notification-item {
+      padding: 12px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .notification-item:last-child {
+      border-bottom: none;
+    }
+    .notification-item p {
+      margin: 0;
+      font-size: 0.95em;
+      color: #1e293b;
+    }
+    .notification-item span {
+      font-size: 0.85em;
+      color: #6b7280;
+    }
+
+    /* Chat Box */
+    .chat-box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .chat-messages {
+      max-height: 300px;
+      overflow-y: auto;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 10px;
+      margin-bottom: 15px;
+      background: #f9fafb;
+    }
+    .message {
+      margin-bottom: 10px;
+    }
+    .message.user {
+      text-align: right;
+    }
+    .message p {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 12px;
+      max-width: 70%;
+    }
+    .message.user p {
+      background: #4f46e5;
+      color: white;
+    }
+    .message.mentor p {
+      background: #e5e7eb;
+      color: #1e293b;
+    }
+
+    .chat-input {
+      display: flex;
+    }
+    .chat-input input {
+      flex: 1;
+      padding: 12px;
+      border-radius: 8px 0 0 8px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+    .chat-input button {
+      padding: 12px 20px;
+      border: none;
+      background: #4f46e5;
+      color: white;
+      border-radius: 0 8px 8px 0;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s ease;
+    }
+    .chat-input button:hover {
+      background: #4338ca;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="brand">Padhaimate</div>
+    <div class="links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="classes.html">Classes</a>
+      <a href="doubts.html">Doubts</a>
+      <a href="resources.html">Resources</a>
+      <a href="notifications.html">Notifications</a>
+    </div>
+  </nav>
+
+  <!-- Container -->
+  <div class="container">
+    <h1>Notifications and Chat</h1>
+
+    <!-- Notifications List -->
+    <div class="notifications">
+      <h2>New Updates</h2>
+      <div class="notification-item">
+        <p>Rohan Sharma answered your doubt on Data Structures.</p>
+        <span>5 mins ago</span>
+      </div>
+      <div class="notification-item">
+        <p>New class 'Database Fundamentals' is available.</p>
+        <span>30 mins ago</span>
+      </div>
+      <div class="notification-item">
+        <p>Priya Singh shared 'Math Formulas Compilation' resource.</p>
+        <span>1 hour ago</span>
+      </div>
+    </div>
+
+    <!-- Chat Box -->
+    <div class="chat-box">
+      <h2>Chat with Mentor</h2>
+      <div class="chat-messages" id="chatMessages">
+        <div class="message mentor"><p>Hello! How can I help you today?</p></div>
+        <div class="message user"><p>I have a doubt in Database topic.</p></div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type a message...">
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Small Script for Demo -->
+  <script>
+    const chatMessages = document.getElementById('chatMessages');
+    const chatInput = document.getElementById('chatInput');
+    const sendBtn = document.getElementById('sendBtn');
+
+    sendBtn.addEventListener('click', () => {
+      const msg = chatInput.value.trim();
+      if(msg) {
+        const messageDiv = document.createElement('div');
+        messageDiv.classList.add('message', 'user');
+        messageDiv.innerHTML = `<p>${msg}</p>`;
+        chatMessages.appendChild(messageDiv);
+        chatInput.value = '';
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+
+        // Demo: Mentor auto reply
+        setTimeout(() => {
+          const mentorMsg = document.createElement('div');
+          mentorMsg.classList.add('message', 'mentor');
+          mentorMsg.innerHTML = `<p>Thanks! Let me check and get back to you.</p>`;
+          chatMessages.appendChild(mentorMsg);
+          chatMessages.scrollTop = chatMessages.scrollHeight;
+        }, 1000);
+      }
+    });
+  </script>
+
+</body>
+</html>

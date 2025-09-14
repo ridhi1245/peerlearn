@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padhaimate | Doubts</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f3f4f6;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #4f46e5;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .brand {
+      font-size: 1.4em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav .links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav .links a:hover {
+      color: #a5b4fc;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #4f46e5;
+      margin-bottom: 20px;
+    }
+
+    /* Ask Doubt Section */
+    .ask-box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+    .ask-box textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      resize: vertical;
+      min-height: 100px;
+      font-size: 1em;
+      margin-bottom: 15px;
+    }
+    .ask-box button {
+      background: #4f46e5;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s ease;
+    }
+    .ask-box button:hover {
+      background: #4338ca;
+    }
+
+    /* Doubts List */
+    .doubt-card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .doubt-card h3 {
+      margin: 0 0 10px 0;
+      color: #1e293b;
+    }
+    .doubt-card p {
+      margin: 0 0 15px 0;
+      color: #555;
+    }
+    .actions {
+      display: flex;
+      gap: 15px;
+    }
+    .actions button {
+      background: #e0e7ff;
+      color: #1e40af;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 12px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .actions button:hover {
+      background: #c7d2fe;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="brand">Padhaimate</div>
+    <div class="links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="resources.html">Resources</a>
+      <a href="classes.html">Classes</a>
+      <a href="doubts.html">Doubts</a>
+    </div>
+  </nav>
+
+  <!-- Container -->
+  <div class="container">
+    <h1>Ask Your Doubts</h1>
+
+    <!-- Ask Doubt Box -->
+    <div class="ask-box">
+      <textarea placeholder="Type your doubt here..."></textarea>
+      <button>Post Doubt</button>
+    </div>
+
+    <!-- Existing Doubts -->
+    <div class="doubt-card">
+      <h3>What is Dependency Injection in Spring Boot?</h3>
+      <p><strong>Answer by Mentor:</strong> Dependency Injection allows you to develop loosely coupled code by letting the framework provide the required objects instead of creating them manually.</p>
+      <div class="actions">
+        <button>👍 Upvote</button>
+        <button>✔ Mark as Accepted</button>
+      </div>
+    </div>
+
+    <div class="doubt-card">
+      <h3>How to configure MySQL with Spring Boot?</h3>
+      <p><strong>Answer by Mentor:</strong> Add the MySQL driver dependency in `pom.xml`, then configure database details in `application.properties`.</p>
+      <div class="actions">
+        <button>👍 Upvote</button>
+        <button>✔ Mark as Accepted</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

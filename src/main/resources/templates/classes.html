@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padhaimate | Classes</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f3f4f6;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #4f46e5;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .brand {
+      font-size: 1.4em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav .links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav .links a:hover {
+      color: #a5b4fc;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #4f46e5;
+      margin-bottom: 20px;
+    }
+
+    /* Create Class Box */
+    .class-box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+    .class-box input,
+    .class-box textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-bottom: 15px;
+      font-size: 1em;
+    }
+    .class-box button {
+      background: #4f46e5;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s ease;
+    }
+    .class-box button:hover {
+      background: #4338ca;
+    }
+
+    /* Class List */
+    .class-card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .class-card h3 {
+      margin: 0 0 10px 0;
+      color: #1e293b;
+    }
+    .class-card p {
+      margin: 4px 0;
+      color: #555;
+    }
+    .class-card button {
+      background: #22c55e;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 12px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background 0.3s ease;
+    }
+    .class-card button:hover {
+      background: #16a34a;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="brand">Padhaimate</div>
+    <div class="links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="resources.html">Resources</a>
+      <a href="classes.html">Classes</a>
+      <a href="doubts.html">Doubts</a>
+    </div>
+  </nav>
+
+  <!-- Container -->
+  <div class="container">
+    <h1>Manage Classes</h1>
+
+    <!-- Create New Class -->
+    <div class="class-box">
+      <h2>Create a Class Offer</h2>
+      <input type="text" placeholder="Enter class topic (e.g., Data Structures)">
+      <textarea placeholder="Enter class details (time, location, online link, etc.)"></textarea>
+      <button>Create Class</button>
+    </div>
+
+   <!-- Available Classes -->
+<div class="class-card">
+  <h3>Introduction to Spring Boot</h3>
+  <p><strong>Time:</strong> 5 PM, 15th Sept</p>
+  <p><strong>Location:</strong> Online (Google Meet)</p>
+  <p><strong>Mentor:</strong> Rohan Sharma</p>
+  <a href="registerclass.html"><button>Register</button></a>
+</div>
+
+<div class="class-card">
+  <h3>Database Fundamentals</h3>
+  <p><strong>Time:</strong> 11 AM, 16th Sept</p>
+  <p><strong>Location:</strong> Chitkara University - Block A</p>
+  <p><strong>Mentor:</strong> Ananya Verma</p>
+  <a href="registerclass.html"><button>Register</button></a>
+</div>
+
+
+  </div>
+
+</body>
+</html>
